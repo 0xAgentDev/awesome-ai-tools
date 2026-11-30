@@ -150,6 +150,7 @@ Speech to text, text to speech, and everything between.
 - [I Found You in the Crowd AI](https://ifoundyouinthecrowdai.com) - Independent AI tool that synthesizes a meet-in-the-crowd video effect from photos. Paid from $7.99. Unofficial; not affiliated with creators, artists, rights holders, or TikTok.
 - [ComfyUI](https://github.com/comfyanonymous/ComfyUI) - Node-based UI for Stable Diffusion workflows. The power tool for serious image generation work.
 - [Fooocus](https://github.com/lllyasviel/Fooocus) - Image generation focused on simplicity. Prompt in, good image out, no parameter fiddling.
+- [Nor Canvas](https://norcanvas.com/) - Hosted infinite-canvas workbench for generating, connecting, and recombining AI images, text, and short videos. (Author-affiliated.)
 
 - [AI 만화 번역기](https://www.mangatranslate.com/ko/ai-manga-translator/) - Ficory LLC의 기업급 만화 리더로, 제품이 지원하는 모든 번역 언어를 제공합니다. 개인은 만화를 일괄 번역하고 번역을 맞춤 설정하며, 스튜디오는 완전한 온라인 Photoshop 스타일 편집기로 작업합니다. API를 개인 작업 흐름에 연결할 수 있으며, 일일 체크인 무료 크레딧과 유료 요금제를 제공합니다.
 
