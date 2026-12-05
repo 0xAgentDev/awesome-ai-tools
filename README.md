@@ -130,6 +130,8 @@ Model Context Protocol: the open standard for giving agents tools. One protocol,
 - [agent-qa](https://vostride.com) - MCP server and CLI for web/mobile QA with memidex persistent memory, validated self-improvement, and reviewable evidence. Free local package; model fees extra.
 - [Context7](https://github.com/upstash/context7) - Gives coding agents up-to-date, version-specific library docs. Free API key, MIT.
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Analyze local video structure and export editable VFML projects through CLI and MCP; generation adapters are incomplete. (Author-affiliated.)
 ## Voice and Audio
 
 Speech to text, text to speech, and everything between.
