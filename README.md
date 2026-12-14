@@ -142,6 +142,7 @@ Speech to text, text to speech, and everything between.
 
 ## Image and Video
 
+- [Vidmoat](https://www.vidmoat.com) - Hosted AI video editor: describe the edit in chat, review it on a multi-track timeline, render MP4; free plan. (Author-affiliated.)
 - [PromptImage](https://promptimage.cloud) - Free AI image gallery and multi-model image/video studio with a prompt library; signup credits, no card.
 - [TeslaWraps](https://teslawraps.design) - Browser Tesla Paint Shop wrap designer with 3D preview and PNG export; core editing free.
 - [GrokVideo Studio](https://grokvideogenerator.dev) - Independent text-to-video and image-to-video generator; free trial; not affiliated with xAI/X.
