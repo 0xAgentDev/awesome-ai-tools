@@ -128,6 +128,7 @@ Model Context Protocol: the open standard for giving agents tools. One protocol,
 - [FastMCP](https://github.com/jlowin/fastmcp) - The fast way to build MCP servers in Python. Decorators in, working server out.
 - [Aident Loadout](https://aident.ai) - Hosted remote MCP server (streamable HTTP, OAuth) that gives coding agents 400+ Skills and reusable app connections through one setup; credentials stay in Vault and every action is logged in Audit. Free pay-as-you-go plan.
 - [agent-qa](https://vostride.com) - MCP server and CLI for web/mobile QA with memidex persistent memory, validated self-improvement, and reviewable evidence. Free local package; model fees extra.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth Streamable HTTP Remote MCP (`https://healthvietnam.com/mcp`, 5 read-only clinical tools and 37 stateless calculators) paired with 5 installable `SKILL.md` clinical/nutrition skills, 41 free web calculators, and a 15-language health directory (informational, non-diagnostic). Free, CC-BY-4.0. (Author-affiliated.)
 - [Context7](https://github.com/upstash/context7) - Gives coding agents up-to-date, version-specific library docs. Free API key, MIT.
 
 ## Voice and Audio
