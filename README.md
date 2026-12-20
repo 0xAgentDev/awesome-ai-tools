@@ -19,6 +19,7 @@ Every link is checked by CI. If something is dead or outdated, open a PR.
 - [Voice and Audio](#voice-and-audio)
 - [Image and Video](#image-and-video)
 - [Workflow Automation](#workflow-automation)
+- [LLM Gateways](#llm-gateways)
 - [Web Search and Scraping for Agents](#web-search-and-scraping-for-agents)
 
 ## Coding Agents
@@ -162,6 +163,12 @@ For agents that need to run on a schedule or react to events.
 - [Langflow](https://github.com/langflow-ai/langflow) - Drag-and-drop builder for LangChain agents and flows.
 - [OpenClaw](https://github.com/openclaw/openclaw) - Personal AI agent that lives on your device and does real work: messages, calendar, browser, cron jobs.
 - [Windmill](https://github.com/windmill-labs/windmill) - Code-first automation and internal apps, self-hostable. Free, open source.
+
+## LLM Gateways
+
+Self-hosted gateways that sit in front of model providers and issue keys, limits, and usage billing.
+
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway and token relay in Go and React. OpenAI and Anthropic compatible, with upstream key-pool failover, RPM/TPM limits, and prepaid usage billing. (Author-affiliated.)
 
 ## Web Search and Scraping for Agents
 
