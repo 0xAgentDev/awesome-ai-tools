@@ -118,6 +118,8 @@ If you cannot measure it, you cannot tell whether the new prompt helped or hurt.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Open source evals for prompts, agents, and RAG, with red-teaming. Free, MIT.
 - [security-audit-skill](https://github.com/cloudflare/security-audit-skill) - Coding-agent skill for multi-phase security audits. Free, open source, MIT.
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - Inspect a permission-gated tutor skill and rerun scripted model-behavior comparisons; mock runs need no API key. (Promoter-affiliated.)
 ## MCP
 
 Model Context Protocol: the open standard for giving agents tools. One protocol, works across Claude Code, Cursor, Gemini CLI, and the rest.
