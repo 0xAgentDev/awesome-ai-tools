@@ -38,6 +38,8 @@ Terminal-first agents that read your repo, edit files, and run commands.
 - [Goose](https://github.com/aaif-goose/goose) - Block's open source terminal coding agent. Bring your own key. Free, Apache-2.0.
 - [PR Agent](https://github.com/The-PR-Agent/pr-agent) - Open source AI reviewer for pull requests. Free, MIT.
 
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat by Seb AI Inc with free S1 Mini/S1/S1 Pro/S2/Coder/S3 models, premium S4/S4.1, API available, tools and reasoning supported. (Author-affiliated.)
+
 ## AI Code Editors
 
 Editors with AI built into the editing experience, not bolted on.
