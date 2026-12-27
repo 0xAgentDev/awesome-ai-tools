@@ -162,6 +162,7 @@ For agents that need to run on a schedule or react to events.
 - [Langflow](https://github.com/langflow-ai/langflow) - Drag-and-drop builder for LangChain agents and flows.
 - [OpenClaw](https://github.com/openclaw/openclaw) - Personal AI agent that lives on your device and does real work: messages, calendar, browser, cron jobs.
 - [Windmill](https://github.com/windmill-labs/windmill) - Code-first automation and internal apps, self-hostable. Free, open source.
+- [Sofia](https://www.sofia-post.com/en) - Schedules social posts from business photos after review in WhatsApp. (Author-affiliated.)
 
 ## Web Search and Scraping for Agents
 
