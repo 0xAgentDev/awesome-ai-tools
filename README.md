@@ -117,6 +117,7 @@ If you cannot measure it, you cannot tell whether the new prompt helped or hurt.
 - [Phoenix](https://github.com/Arize-ai/phoenix) - Open source AI observability from Arize. Trace and troubleshoot LLM apps locally.
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Open source evals for prompts, agents, and RAG, with red-teaming. Free, MIT.
 - [security-audit-skill](https://github.com/cloudflare/security-audit-skill) - Coding-agent skill for multi-phase security audits. Free, open source, MIT.
+- [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compare reported usage at matching steps across two agent workflows using a fixed-input replay. (Author-affiliated.)
 
 ## MCP
 
