@@ -84,6 +84,8 @@ Give models access to your documents instead of hoping they memorized them.
 - [DisconfirmAI](https://disconfirmai.com/en) - Investment research platform that stress-tests ideas by seeking evidence that could overturn a thesis before you commit. Daily reading, filings research, change radar.
 - [LlamaIndex](https://github.com/run-llama/llama_index) - Data framework for RAG: ingest, index, and query your documents. Free, open source, MIT.
 
+- [remio](https://www.remio.ai/) - Desktop assistant for searching across local files, notes, and meeting transcripts and creating editable files from the results. (Author-affiliated.)
+
 ## Vector Databases
 
 Where the embeddings live.
